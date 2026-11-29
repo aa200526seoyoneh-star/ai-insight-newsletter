@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 27 Nov 2026 07:10:38 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:03:53 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Monthly Special | GM의 부품사 자동화 채점, 반도체 값 상승이 겹친 11월</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261130.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 06:50:00 +0900</pubDate>
+      <category>Monthly Special</category>
+      <description>[THE AI INSIGHT] Monthly Special | GM의 부품사 자동화 채점, 반도체 값 상승이 겹친 11월</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Weekly | 클로드, 167년 미해결 리만 가설 증명 — 이번 주 AI 흐름 정리</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261127.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 20 Oct 2026 06:50:00 +0900</pubDate>
       <category>Deep Dive</category>
       <description>[THE AI INSIGHT] Deep Dive | NVIDIA, 유럽 산업 AI에 100억 달러 — GTC Berlin 개막</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Briefing | GM, 부품 공급사 선정 기준에 AI 활용도 반영</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261019.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261019.html</guid>
-      <pubDate>Mon, 19 Oct 2026 06:50:00 +0900</pubDate>
-      <category>Briefing</category>
-      <description>[THE AI INSIGHT] Briefing | GM, 부품 공급사 선정 기준에 AI 활용도 반영</description>
     </item>
   </channel>
 </rss>
