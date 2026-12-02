@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:54:40 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:56:34 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Guide | Gemini Notebook, 출처로 인터랙티브 사이트 만들기</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261203.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261203.html</guid>
+      <pubDate>Thu, 03 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Guide</category>
+      <description>[THE AI INSIGHT] Guide | Gemini Notebook, 출처로 인터랙티브 사이트 만들기</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Compact | BMW 란츠후트 공장, AI 품질을 협력사까지 넓혀</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261202.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 23 Oct 2026 06:50:00 +0900</pubDate>
       <category>Weekly</category>
       <description>[THE AI INSIGHT] Weekly | NVIDIA &#x27;AI는 제조 산업&#x27; 선언, Arda 15억$ 데뷔, 현대차 200건 기술 공개</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Guide | Cursor — AI 에이전트가 PR 56%를 머지하는 코딩 IDE</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261022.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261022.html</guid>
-      <pubDate>Thu, 22 Oct 2026 06:50:00 +0900</pubDate>
-      <category>Guide</category>
-      <description>[THE AI INSIGHT] Guide | Cursor — AI 에이전트가 PR 56%를 머지하는 코딩 IDE</description>
     </item>
   </channel>
 </rss>
