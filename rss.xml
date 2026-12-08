@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:06:07 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:58:50 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Compact | 한미약품, 품질보증 문서 검토에 AI 에이전트 시범 적용 — 연 500시간 이상 절감 예상</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261209.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261209.html</guid>
+      <pubDate>Wed, 09 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Compact</category>
+      <description>[THE AI INSIGHT] Compact | 한미약품, 품질보증 문서 검토에 AI 에이전트 시범 적용 — 연 500시간 이상 절감 예상</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Deep Dive | AWS 리인벤트 2026, 에이전트를 &#x27;새 슈퍼 유저&#x27;로 — 신원/규칙/맥락 장치 잇따라 공개</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261208.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 29 Oct 2026 06:50:00 +0900</pubDate>
       <category>Guide</category>
       <description>[THE AI INSIGHT] Guide | Gamma 5 — AI 프레젠테이션의 &#x27;AI 냄새&#x27; 지우다</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Compact | SAP TechEd, AI 에이전트로 &#x27;자율 기업&#x27; 본격 선언</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261028.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261028.html</guid>
-      <pubDate>Wed, 28 Oct 2026 06:50:00 +0900</pubDate>
-      <category>Compact</category>
-      <description>[THE AI INSIGHT] Compact | SAP TechEd, AI 에이전트로 &#x27;자율 기업&#x27; 본격 선언</description>
     </item>
   </channel>
 </rss>
