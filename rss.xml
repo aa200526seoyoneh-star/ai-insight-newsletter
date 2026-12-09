@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:58:50 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:06:56 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Guide | ChatGPT Dots — 대화가 끝나도 일하는 상시 에이전트, Plus 요금제로 확대</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261210.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261210.html</guid>
+      <pubDate>Thu, 10 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Guide</category>
+      <description>[THE AI INSIGHT] Guide | ChatGPT Dots — 대화가 끝나도 일하는 상시 에이전트, Plus 요금제로 확대</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Compact | 한미약품, 품질보증 문서 검토에 AI 에이전트 시범 적용 — 연 500시간 이상 절감 예상</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261209.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 30 Oct 2026 06:50:00 +0900</pubDate>
       <category>Monthly Special</category>
       <description>[THE AI INSIGHT] Monthly Special | GM AI 평가 기준 도입, Tesla 로봇 양산 — OEM이 판을 바꾼 10월</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Guide | Gamma 5 — AI 프레젠테이션의 &#x27;AI 냄새&#x27; 지우다</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261029.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202610/newsletter_20261029.html</guid>
-      <pubDate>Thu, 29 Oct 2026 06:50:00 +0900</pubDate>
-      <category>Guide</category>
-      <description>[THE AI INSIGHT] Guide | Gamma 5 — AI 프레젠테이션의 &#x27;AI 냄새&#x27; 지우다</description>
     </item>
   </channel>
 </rss>
