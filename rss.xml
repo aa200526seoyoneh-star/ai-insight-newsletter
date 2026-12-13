@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:05:36 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:00:18 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Briefing | 현대차그룹, 2030년까지 협력사에 8.5조 — AI/스마트공장 교육은 3차 협력사까지</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261214.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261214.html</guid>
+      <pubDate>Mon, 14 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Briefing</category>
+      <description>[THE AI INSIGHT] Briefing | 현대차그룹, 2030년까지 협력사에 8.5조 — AI/스마트공장 교육은 3차 협력사까지</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Weekly | 오픈AI 에이전트 16개, 마쓰다 CX-5 공기저항 시뮬레이션서 9.3% 줄여</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261211.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 03 Nov 2026 06:50:00 +0900</pubDate>
       <category>Deep Dive</category>
       <description>[THE AI INSIGHT] Deep Dive | 현대차/기아 &#x27;폴라리스&#x27; AI 에이전트, 자율공장 시대를 열다</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Briefing | Anthropic 역대 최대 $100B AI 상장 시동, 올트먼 삼성/SK 동시 회동</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261102.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261102.html</guid>
-      <pubDate>Mon, 02 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Briefing</category>
-      <description>[THE AI INSIGHT] Briefing | Anthropic 역대 최대 $100B AI 상장 시동, 올트먼 삼성/SK 동시 회동</description>
     </item>
   </channel>
 </rss>
