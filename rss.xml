@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:00:18 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:11:11 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Deep Dive | LG전자 산업용 로봇 AI, UL 3115 안전 인증 — 피지컬 AI 경쟁이 시연에서 검증으로</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261215.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261215.html</guid>
+      <pubDate>Tue, 15 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Deep Dive</category>
+      <description>[THE AI INSIGHT] Deep Dive | LG전자 산업용 로봇 AI, UL 3115 안전 인증 — 피지컬 AI 경쟁이 시연에서 검증으로</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Briefing | 현대차그룹, 2030년까지 협력사에 8.5조 — AI/스마트공장 교육은 3차 협력사까지</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261214.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 04 Nov 2026 06:50:00 +0900</pubDate>
       <category>Compact</category>
       <description>[THE AI INSIGHT] Compact | 산업부, AI팩토리 245곳 성과 기반 &#x27;풀스택&#x27; 확산 4단계 전략 가동</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Deep Dive | 현대차/기아 &#x27;폴라리스&#x27; AI 에이전트, 자율공장 시대를 열다</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261103.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261103.html</guid>
-      <pubDate>Tue, 03 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Deep Dive</category>
-      <description>[THE AI INSIGHT] Deep Dive | 현대차/기아 &#x27;폴라리스&#x27; AI 에이전트, 자율공장 시대를 열다</description>
     </item>
   </channel>
 </rss>
