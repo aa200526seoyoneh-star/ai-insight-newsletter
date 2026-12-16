@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:04:02 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:05:56 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Guide | Google Meet 제미나이 — 통역 대기 2초 미만, 자동 회의록 25개 언어로</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261217.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261217.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Guide</category>
+      <description>[THE AI INSIGHT] Guide | Google Meet 제미나이 — 통역 대기 2초 미만, 자동 회의록 25개 언어로</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Compact | 카본식스, 창원에 피지컬 AI 허브 개소 — &#x27;로봇에 공정 가르치는 기간 두세 달에서 2주로&#x27;</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261216.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 06:50:00 +0900</pubDate>
       <category>Weekly</category>
       <description>[THE AI INSIGHT] Weekly | Anthropic Q3 $17B 공개, 산업부 제조 AI 전국 확산 시동</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Guide | SAP Joule Work — 제조 어시스턴트 정식 출시, ERP 위의 AI 비서</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261105.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261105.html</guid>
-      <pubDate>Thu, 05 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Guide</category>
-      <description>[THE AI INSIGHT] Guide | SAP Joule Work — 제조 어시스턴트 정식 출시, ERP 위의 AI 비서</description>
     </item>
   </channel>
 </rss>
