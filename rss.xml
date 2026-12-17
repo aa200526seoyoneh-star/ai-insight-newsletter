@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:05:56 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:09:13 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Weekly | 보스턴다이나믹스 아틀라스, 현대차 미국 공장 부품 서열 실증 98% 완료 — 20분에 한 번은 사람 도움</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261218.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261218.html</guid>
+      <pubDate>Fri, 18 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Weekly</category>
+      <description>[THE AI INSIGHT] Weekly | 보스턴다이나믹스 아틀라스, 현대차 미국 공장 부품 서열 실증 98% 완료 — 20분에 한 번은 사람 도움</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Guide | Google Meet 제미나이 — 통역 대기 2초 미만, 자동 회의록 25개 언어로</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261217.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 09 Nov 2026 06:50:00 +0900</pubDate>
       <category>Briefing</category>
       <description>[THE AI INSIGHT] Briefing | NVIDIA AI Day Seoul 오늘 개막, 피지컬 AI 15개 세션 삼성/SK/LG 총출동</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Weekly | Anthropic Q3 $17B 공개, 산업부 제조 AI 전국 확산 시동</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261106.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261106.html</guid>
-      <pubDate>Fri, 06 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Weekly</category>
-      <description>[THE AI INSIGHT] Weekly | Anthropic Q3 $17B 공개, 산업부 제조 AI 전국 확산 시동</description>
     </item>
   </channel>
 </rss>
