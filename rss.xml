@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:09:13 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:04:19 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Briefing | 현대차그룹, 새만금 AI 데이터센터 10조로 증액 — 2027년 3월 착공해 자율주행/로봇 학습 거점으로</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261221.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261221.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Briefing</category>
+      <description>[THE AI INSIGHT] Briefing | 현대차그룹, 새만금 AI 데이터센터 10조로 증액 — 2027년 3월 착공해 자율주행/로봇 학습 거점으로</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Weekly | 보스턴다이나믹스 아틀라스, 현대차 미국 공장 부품 서열 실증 98% 완료 — 20분에 한 번은 사람 도움</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261218.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 10 Nov 2026 06:50:00 +0900</pubDate>
       <category>Deep Dive</category>
       <description>[THE AI INSIGHT] Deep Dive | AI 반도체 쟁탈전, BMW 협력사 Aumovio &#x27;내년 원가 1.5조원 폭등&#x27; 경고</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Briefing | NVIDIA AI Day Seoul 오늘 개막, 피지컬 AI 15개 세션 삼성/SK/LG 총출동</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261109.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261109.html</guid>
-      <pubDate>Mon, 09 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Briefing</category>
-      <description>[THE AI INSIGHT] Briefing | NVIDIA AI Day Seoul 오늘 개막, 피지컬 AI 15개 세션 삼성/SK/LG 총출동</description>
     </item>
   </channel>
 </rss>
