@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:04:06 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:10:18 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Guide | Excel의 Copilot — Claude Opus 5.6 순차 적용, 데이터 정리와 변경 이력까지</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261224.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261224.html</guid>
+      <pubDate>Thu, 24 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Guide</category>
+      <description>[THE AI INSIGHT] Guide | Excel의 Copilot — Claude Opus 5.6 순차 적용, 데이터 정리와 변경 이력까지</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Compact | 중기부/산업부, 2027년 기업 R&amp;D 8.5조 원 통합공고 — 제조 AI 전환과 메가프로젝트에 1조 6,866억 원</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261223.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 13 Nov 2026 06:50:00 +0900</pubDate>
       <category>Weekly</category>
       <description>[THE AI INSIGHT] Weekly | TSMC, OpenAI/Anthropic에 10억 달러 투자 승인 — 반도체-AI 수직 결합 가속</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Guide | Perplexity, 검색 AI에서 상시 업무 에이전트로</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261112.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261112.html</guid>
-      <pubDate>Thu, 12 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Guide</category>
-      <description>[THE AI INSIGHT] Guide | Perplexity, 검색 AI에서 상시 업무 에이전트로</description>
     </item>
   </channel>
 </rss>
