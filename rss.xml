@@ -5,8 +5,16 @@
     <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/</link>
     <description>제조업 실무자·AX팀 대상 일간 AI 뉴스레터. 평일 06:50 KST 발송.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:10:18 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:09:06 +0900</lastBuildDate>
     <atom:link href="https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[THE AI INSIGHT] Briefing | 도요타, 모토마치 공장 2029년 멈추고 AI/로봇 &#x27;미래 공장&#x27;으로 재건 — 2033년 재가동</title>
+      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261228.html</link>
+      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261228.html</guid>
+      <pubDate>Mon, 28 Dec 2026 06:50:00 +0900</pubDate>
+      <category>Briefing</category>
+      <description>[THE AI INSIGHT] Briefing | 도요타, 모토마치 공장 2029년 멈추고 AI/로봇 &#x27;미래 공장&#x27;으로 재건 — 2033년 재가동</description>
+    </item>
     <item>
       <title>[THE AI INSIGHT] Guide | Excel의 Copilot — Claude Opus 5.6 순차 적용, 데이터 정리와 변경 이력까지</title>
       <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202612/newsletter_20261224.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 16 Nov 2026 06:50:00 +0900</pubDate>
       <category>Briefing</category>
       <description>[THE AI INSIGHT] Briefing | 삼성전자 온양 HBM 46조 착공, AI 반도체 공급 경쟁 가속</description>
-    </item>
-    <item>
-      <title>[THE AI INSIGHT] Weekly | TSMC, OpenAI/Anthropic에 10억 달러 투자 승인 — 반도체-AI 수직 결합 가속</title>
-      <link>https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261113.html</link>
-      <guid isPermaLink="true">https://aa200526seoyoneh-star.github.io/ai-insight-newsletter/archive/202611/newsletter_20261113.html</guid>
-      <pubDate>Fri, 13 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Weekly</category>
-      <description>[THE AI INSIGHT] Weekly | TSMC, OpenAI/Anthropic에 10억 달러 투자 승인 — 반도체-AI 수직 결합 가속</description>
     </item>
   </channel>
 </rss>
